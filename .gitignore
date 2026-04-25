@@ -1,0 +1,29 @@
+# Maven
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# Uploads (user files)
+uploads/
+
+# Python
+ai-service/__pycache__/
+ai-service/*.pyc
+ai-service/weights/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+*.env
